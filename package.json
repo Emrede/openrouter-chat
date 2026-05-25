@@ -4,7 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "tsx server.ts",
+    "start": "tsx server.ts",
+    "chat": "tsx chat.ts"
   },
   "keywords": [],
   "author": "",
@@ -12,9 +14,13 @@
   "type": "module",
   "dependencies": {
     "@openrouter/sdk": "^0.12.35",
-    "dotenv": "^17.4.2"
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
   },
   "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
     "tsx": "^4.22.3"
   }
 }

@@ -1,6 +1,6 @@
 # OpenRouter Chat
 
-A TypeScript CLI app for chatting with OpenRouter models.
+A full-stack chat application using OpenRouter API with streaming responses.
 
 ## Setup
 
@@ -18,17 +18,35 @@ Get your API key at: https://openrouter.ai/settings/keys
 
 ## Run
 
+### Backend Server (port 3000)
+
 ```bash
-npx tsx chat.ts
+npm run dev
 ```
 
-Type your message and press Enter. The assistant responds with streaming text.
+### Frontend (port 5173)
 
-Type `exit` to quit.
+```bash
+cd client && npm run dev
+```
+
+Then open http://localhost:5173 in your browser.
+
+### CLI Chat
+
+```bash
+npm run chat
+```
+
+## Architecture
+
+- **Backend**: Express server (`server.ts`) at port 3000
+- **Frontend**: Vite + React + Tailwind (`/client`) at port 5173
+- Streaming responses via chunked transfer
 
 ## Change Model
 
-Edit `chat.ts` and change the model string:
+Edit `server.ts` and change the model string:
 
 ```typescript
 model: 'openrouter/free'
